@@ -1,0 +1,8 @@
+{
+"name": "magitech",
+"displayName": "Magitech", 
+"author": "Danny",
+"description": "Um mundo de tecnologia e magia.",
+"version": "1.0.0",
+"minGameVersion": "160.8"
+}
