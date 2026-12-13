@@ -1,1 +1,7 @@
 
+{
+  "type": "item",
+  "name": "Cristal Arcano",
+  "description": "Um cristal que armazena energia mágica.",
+  "color": "55CFFF"
+}
