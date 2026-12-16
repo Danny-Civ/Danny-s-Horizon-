@@ -2,7 +2,7 @@
 {
   "type": "GenericCrafter",
   "name": "Extrator Arcano",
-  "description": "Uma máquina que utiliza areia e energia elétrica para produzir Cristais Arcanos.",
+  "description": "Produz Cristais Arcanos utilizando areia e energia elétrica.",
   "size": 2,
   "health": 240,
   "category": "crafting",
