@@ -1,0 +1,25 @@
+
+{
+  "type": "GenericCrafter",
+  "name": "Extrator Arcano",
+  "description": "Uma máquina que utiliza areia e energia elétrica para produzir Cristais Arcanos.",
+  "size": 2,
+  "health": 240,
+  "category": "crafting",
+  "requirements": [
+    "copper/80",
+    "lead/60",
+    "silicon/30"
+  ],
+  "hasItems": true,
+  "hasPower": true,
+  "itemCapacity": 10,
+  "craftTime": 120,
+  "consumes": {
+    "power": 0.5,
+    "items": [
+      "sand/2"
+    ]
+  },
+  "outputItem": "magitech-arcane-crystal/1"
+}
